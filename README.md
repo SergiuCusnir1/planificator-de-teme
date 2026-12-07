@@ -32,3 +32,8 @@ https://www.figma.com/design/VYJzihqC8g4TGegJNyfexc/Untitled?node-id=0-1&t=TjKZO
 
 Întreținerea Proiectului
 - Proiectul este realizat și întreținut de autor
+
+Îmbunătățiri viitoare
+- Funcție de căutare a temelor
+- Notificări pentru temele limită
+- Îmbunătățirea interfeței grafice
